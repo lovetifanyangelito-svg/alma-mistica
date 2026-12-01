@@ -40,7 +40,7 @@ header p{font-size:20px;color:#f8e6ff}
 
 .decoracion{
  color:#ffd779;
- font-size:25px;
+2 font-size:25px;
  text-shadow:0 0 15px #f6c45c;
 }
 
@@ -169,22 +169,21 @@ button:hover{box-shadow:0 0 25px #ffe39b}
  align-items:center;
  justify-content:center;
  overflow:hidden;
+
  background:
- radial-gradient(circle at center,#70269a,#350c58 60%,#170526);
+ linear-gradient(#17052622,#17052622),
+ url("Reverso-tarot.jpeg") center/cover;
+
+ border:3px double #f4ce73;
+ box-shadow:0 0 20px #d4a33f;
 }
 
 .reverso svg{
- width:85%;
- height:85%;
- filter:drop-shadow(0 0 8px #e9bd59);
+ display:none;
 }
 
 .reverso:after{
- content:"✦";
- position:absolute;
- color:#ffe5a0;
- font-size:25px;
- text-shadow:0 0 15px gold;
+ display:none;
 }
 
 .frente{
