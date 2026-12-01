@@ -57,7 +57,34 @@ main{max-width:950px;margin:auto;padding:18px}
 
 h2{color:#ffdc91}
 
-.velas{font-size:40px;margin:18px}
+.galeria-mistica{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ align-items:center;
+ gap:15px;
+ margin:25px auto;
+}
+
+.imagen-mistica{
+ width:100%;
+ max-width:250px;
+ height:auto;
+ border-radius:18px;
+ border:2px solid #d9ad59;
+ box-shadow:0 0 20px #923bd1;
+ transition:transform .3s ease;
+}
+
+.imagen-mistica:hover{
+ transform:scale(1.04);
+}
+
+@media(max-width:500px){
+ .imagen-mistica{
+  max-width:90%;
+ }
+}
 
 .vela{
  display:inline-block;
@@ -235,11 +262,22 @@ footer{
 
  <div class="decoracion">✧ ¿QUE SECRETO TIENE EL DESTINO PARA TI? ✧</div>
 
- <div class="lectura.jpeg">
-  <span class="dinero.jpeg"></span>
-  <span class="hombre.jpeg"></span>
-  <span class="lectura.jpeg"></span>
- </div>
+ <div class="galeria-mistica">
+
+  <img src="lectura.jpeg"
+       alt="Lecturas de cartas"
+       class="imagen-mistica">
+
+  <img src="dinero.jpeg"
+       alt="Atraer dinero y abundancia"
+       class="imagen-mistica">
+
+  <img src="hombre.jpeg"
+       alt="Atraer el amor"
+       class="imagen-mistica">
+
+</div>
+ 
 
  <h2>Tu espacio de Tarot</h2>
  <p>Respira, conecta con tu pregunta y elige tu lectura.</p>
